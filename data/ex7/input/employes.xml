@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<employees>
+  <employee>
+    <id>1</id>
+    <name>Alice Dupont</name>
+    <age>25</age>
+    <department>Informatique</department>
+  </employee>
+  <employee>
+    <id>2</id>
+    <name>Bob Martin</name>
+    <age>30</age>
+    <department>Ressources Humaines</department>
+  </employee>
+  <employee>
+    <id>3</id>
+    <name>Charlie Petit</name>
+    <age>17</age>
+    <department>Stagiaire</department>
+  </employee>
+</employees>

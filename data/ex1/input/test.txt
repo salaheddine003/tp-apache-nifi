@@ -1,0 +1,2 @@
+Bonjour, ceci est un fichier test pour l'exercice 1.
+Ce fichier va être copié d'un répertoire source vers un répertoire destination avec NiFi.
